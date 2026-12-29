@@ -1,0 +1,18 @@
+Package: com.besiktasliseba.macstatusbaranddock
+Version: 1.9.4plusx
+Architecture: iphoneos-arm64
+Maintainer: besiktasliseba
+Installed-Size: 44012
+Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit, com.opa334.altlist, com.opa334.choicy | com.exile90.icleanerpro
+Conflicts: com.mikiyan1978.macdock
+Replaces: com.besiktasliseba.macdesktop
+Filename: debs/1.9.4plusx-Rootless-R4-Final.deb
+Size: 12082300
+MD5sum: 9178666cf562afc3159e732784610d7f
+SHA1: 3fd0683af2d4b396bb4ac5aee7b51e8e6cff9066
+SHA256: addb9704cb39e6a64bb3249422b058586048d1802ddf542862073edc5a85e8e3
+Section: Tweaks
+Description: A macOS-style status bar, menus, windows and Dock for iPadOS. iPad only.
+Author: besiktasliseba
+Name: MacStatusBar&Dock
+
